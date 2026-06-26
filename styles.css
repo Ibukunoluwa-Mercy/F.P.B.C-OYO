@@ -977,6 +977,10 @@ footer {
     background-color: #0047ab;
 }
 
+/* .navbar-toggler:hover{
+    border: 2px solid #0B2275;
+} */
+
 
 /* Responsiveness */
 @media (max-width: 1000px) {
@@ -998,6 +1002,29 @@ footer {
 
     footer {
         margin-top: 10px;
+    }
+
+    .contact-section {
+        flex-direction: column;
+        gap: 30px;
+        padding: 30px 20px;
+        align-items: stretch;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .second-contact {
+        width: 100%;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form button {
+        width: 100%;
+        max-width: 100%;
     }
 }
 
@@ -1038,13 +1065,38 @@ footer {
         width: calc(50% - 20px);
     }
 
-        .footer-1 ul {
+    .about-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .schedule-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card-s {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin-left: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer-1 ul {
         text-align: center;
         padding: 0;
         margin: 0;
         list-style: none;
         display: grid;
         grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    }
+
+    .ministry-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
     }
 }
 
@@ -1144,9 +1196,9 @@ footer {
         padding: 10px 15px 8px;
     }
 
-        .footer-2{
-            width: 100%;
-        }
+    .footer-2 {
+        width: 100%;
+    }
 
     .footer-1 h3,
     .footer-2 h3 {
@@ -1158,9 +1210,9 @@ footer {
     }
 
     .footer-1 ul {
-        text-align: center;
+        text-align: justify;
         padding: 0;
-        margin: 0;
+        margin-left: 20px;
         list-style: none;
 
     }
@@ -1180,5 +1232,82 @@ footer {
         padding: 6px 0;
         display: block;
         white-space: normal;
+    }
+
+    .about-section {
+        display: grid;
+                            margin-left: 20px;
+            justify-content: center;
+            align-items: center;
+    }
+
+    .subfirst-section {
+        width: 100%;
+    }
+
+    .schedule-container {
+        display: grid;
+        margin-left: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card-s {
+        display: grid;
+        margin-left: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .ministry-section {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .first-ministry-section {
+        margin: 20px;
+    }
+
+    .contact-section {
+        padding: 20px 15px;
+        gap: 20px;
+    }
+
+    .first-contact h3 {
+        font-size: 18px;
+    }
+
+    .subfirst-contact {
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .contact-icon {
+        width: 48px;
+        height: 52px;
+        font-size: 18px;
+    }
+
+    .subfirst-contact-one h5 {
+        font-size: 16px;
+    }
+
+    .subfirst-contact-one p,
+    .second-contact p {
+        font-size: 14px;
+    }
+
+    .second-contact {
+        padding: 16px;
+    }
+
+    .contact-form h2 {
+        font-size: 18px;
+    }
+
+    .contact-form input,
+    .contact-form textarea,
+    .contact-form button {
+        padding: 10px;
     }
 }
